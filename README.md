@@ -52,7 +52,7 @@ The model explains **49.6%** of the variation in satisfaction.
 **Research model**
 
 <p align="center">
-  <img src="figures/research_model.png" alt="Figure 1. Proposed research model" width="700"><br>
+  <img src="Figures/research_model.png" alt="Figure 1. Proposed research model" width="700"><br>
   <em>Figure 1. Proposed research model (from the paper, in Vietnamese)</em>
 </p>
 
